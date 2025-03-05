@@ -1,1 +1,3 @@
-Welcome to the envisalink_new wiki!
+[[images/logo.png]]
+
+Welcome to the EyezOn Integration for Home Assistant wiki!
